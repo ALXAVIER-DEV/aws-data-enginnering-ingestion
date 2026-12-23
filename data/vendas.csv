@@ -1,0 +1,6 @@
+id_pedido,produto,categoria,valor,data
+1,Notebook,Eletronicos,3500,2026-01-01
+2,Mouse,Eletronicos,150,2026-01-01
+3,Cadeira,Moveis,800,2026-01-02
+4,Monitor,Eletronicos,1200,2026-01-02
+5,Mesa,Moveis,950,2026-01-03
